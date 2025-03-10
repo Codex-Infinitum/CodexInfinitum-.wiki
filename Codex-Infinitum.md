@@ -1,4 +1,5 @@
 # 📜 Preface – Codex Infinitum (C.I.) 🚀
+[Preface - codex infinitium](https://youtu.be/LVph921JMSk?si=QUR1giUyzv4OjfzX)
 
 > "At the dawn of existence, there was no light, no darkness—only infinite possibilities waiting to manifest."
 
